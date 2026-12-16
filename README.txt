@@ -1,0 +1,1 @@
+Publish these files together on an HTTPS static site. Upgrade at the same web address to retain device-local logs. Open in iPhone Safari, Share > Add to Home Screen. Launch from the icon online once and wait for Ready offline. Videos require internet. Clearing website data removes logs.
